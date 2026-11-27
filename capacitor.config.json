@@ -1,0 +1,8 @@
+{
+  "appId": "org.crystalscout.app",
+  "appName": "Crystal Scout",
+  "webDir": "www",
+  "server": { "androidScheme": "https" },
+  "android": { "backgroundColor": "#0f4c3a" },
+  "ios": { "backgroundColor": "#0f4c3a" }
+}

@@ -1,0 +1,25 @@
+{
+  "name": "crystal-scout-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Crystal Open Scouts app — website content, login, Friday meeting attendance, yearly report",
+  "scripts": {
+    "serve": "npx http-server www -p 8080",
+    "add:android": "npx cap add android",
+    "add:ios": "npx cap add ios",
+    "icons": "npx @capacitor/assets generate --iconBackgroundColor #0f4c3a --splashBackgroundColor #0f4c3a",
+    "sync": "npx cap sync"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.1.2",
+    "@capacitor/browser": "^6.0.2",
+    "@capacitor/core": "^6.1.2",
+    "@capacitor/filesystem": "^6.0.1",
+    "@capacitor/ios": "^6.1.2",
+    "@capacitor/share": "^6.0.2"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "^3.0.5",
+    "@capacitor/cli": "^6.1.2"
+  }
+}

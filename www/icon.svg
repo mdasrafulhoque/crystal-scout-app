@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#0f4c3a"/>
+  <polygon points="256,86 392,256 256,426 120,256" fill="none" stroke="#e8b931" stroke-width="22" stroke-linejoin="round"/>
+  <polygon points="256,86 300,256 256,426 212,256" fill="#e8b931" opacity=".35"/>
+  <text x="256" y="300" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="150" fill="#ffffff">C</text>
+</svg>
