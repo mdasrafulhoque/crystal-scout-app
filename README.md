@@ -32,8 +32,15 @@
 config.js বা কোড বদলে GitHub-এ push করলেই নতুন APK তৈরি হবে।
 Play Store-এ দিতে হলে signed release build লাগবে, আর Google Play Developer অ্যাকাউন্টে এককালীন $25 খরচ।
 
+## ওয়েব ভার্সন (GitHub Pages, ফ্রি)
+1. repo-র **Settings → Pages → Build and deployment → Source** থেকে **GitHub Actions** বেছে নিন (শুধু প্রথমবার)
+2. **Actions → Deploy Web Version → Run workflow** চাপুন
+3. ওয়েব ভার্সনের লিংক হবে: https://mdasrafulhoque.github.io/crystal-scout-app/
+
+এরপর `www` ফোল্ডারে কিছু বদলালেই ওয়েব ভার্সন নিজে থেকে আপডেট হবে।
+
 ## ধাপ ৩: iPhone (iOS)
-- **এখনই, ফ্রিতে:** `www` ফোল্ডারটা Netlify বা GitHub Pages-এ হোস্ট করুন। iPhone-এর Safari দিয়ে লিংকটা খুলে **Share → Add to Home Screen** চাপলে অ্যাপের মতো আইকন হয়ে যাবে। ডেটা Android অ্যাপের সাথে একই থাকবে
+- **এখনই, ফ্রিতে:** ওয়েব ভার্সনের লিংকটা iPhone-এর Safari দিয়ে খুলে **Share → Add to Home Screen** চাপলে অ্যাপের মতো আইকন হয়ে যাবে। ডেটা Android অ্যাপের সাথে একই থাকবে
 - **আসল iOS অ্যাপ / App Store:** Apple Developer অ্যাকাউন্ট (বছরে $99) আর একটা Mac (Xcode) লাগবে। Mac-এ চালাবেন:
   ```
   npm install
